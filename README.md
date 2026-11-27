@@ -2,7 +2,7 @@
 
 **Data Analyst | BI & Product Analytics | SQL · Python · DWH**
 
-Based in Belgrade, Serbia · Open to remote and hybrid opportunities
+Based in Belgrade, Serbia · Open to Data Analyst and BI Analyst roles (on-site, hybrid or remote)
 
 [LinkedIn](https://www.linkedin.com/in/heissasss/) · [GitHub](https://github.com/heissasss) · [Portfolio](https://heissasss.github.io)
 
@@ -32,7 +32,9 @@ Selected outcomes:
 
 ## Selected Projects
 
+- [iGaming Player Performance](https://github.com/heissasss/igaming-bi-dashboard) — Tableau executive dashboard (GGR / NGR, acquisition channels, player funnel, cohort retention), with every metric rebuilt in SQL.
 - [Affiliate Funnel Dashboard](https://github.com/heissasss/PowerBI_dash) — player acquisition funnel, affiliate performance, cohort conversions, and data quality analysis.
+- [Repeat-Loan Retention Analysis](https://github.com/heissasss/retention-analysis) — SQL tasks, retention chart analysis, and a Power BI dashboard.
 - [CIFAR-10 CNN Classifier](https://github.com/heissasss/classification) — custom CNN, model evaluation, Gradio demo, and Docker.
 
 ## Technical Skills
